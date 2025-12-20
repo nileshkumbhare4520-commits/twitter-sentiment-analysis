@@ -8,7 +8,7 @@ and real-world performance.
 
 ---
 
-## 🔍 Problem Statement
+## Problem Statement
 Classify tweets into:
 - **0 → Negative**
 - **1 → Positive**
@@ -17,7 +17,7 @@ Dataset used: **Sentiment140**
 
 ---
 
-## 🧠 Models Implemented
+## Models Implemented
 - Logistic Regression (TF-IDF)
 - LSTM
 - GRU
@@ -25,7 +25,7 @@ Dataset used: **Sentiment140**
 
 ---
 
-## 🚀 Final Model Performance (DistilBERT)
+## Final Model Performance (DistilBERT)
 - Accuracy: **80%**
 - Precision: **0.80**
 - Recall: **0.80**
@@ -33,8 +33,9 @@ Dataset used: **Sentiment140**
 
 ---
 
-## 🖥️ How to Run the Flask App (WSL/Linux)
+## How to Run the Flask App (WSL/Linux)
 
 ### 1. Activate virtual environment
 ```bash
 source venv/bin/activate
+
