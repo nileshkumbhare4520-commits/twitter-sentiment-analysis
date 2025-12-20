@@ -21,7 +21,7 @@ Dataset used: **Sentiment140**
 - Logistic Regression (TF-IDF)
 - LSTM
 - GRU
-- **DistilBERT (distilbert-base-uncased)** ✅ *Final model*
+- **DistilBERT (distilbert-base-uncased)** ---*Final model*
 
 ---
 
@@ -38,4 +38,5 @@ Dataset used: **Sentiment140**
 ### 1. Activate virtual environment
 ```bash
 source venv/bin/activate
+
 
