@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+
+# Git
+.git
+.gitignore
+
+# Notebooks & experiments
+notebooks/
+
+# Data (training only, not needed for inference)
+data/
+
+# Large model training artifacts (optional)
+models/bert_model/
+
+# OS
+.DS_Store
